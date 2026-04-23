@@ -8,6 +8,7 @@
       name="description"
       content="Najprostsza strona testowa do osadzania widgetów i sprawdzania integracji."
     />
+    <link rel="stylesheet" href="https://app.ogarneo.pl/static/widget/neoschool-widget.css" />
     <style>
       :root {
         color-scheme: light;
@@ -128,10 +129,10 @@
         <div class="grid">
           <section class="panel" aria-labelledby="widget-title">
             <h2 id="widget-title">Widget slot</h2>
-            <div class="widget-slot" id="widget-slot">
+            <div class="widget-slot" id="neoschool-widget" data-widget-key="37fe9ecf0c28446f993fcac41208135c" data-api-url="https://app.ogarneo.pl">
               <div>
-                <p class="hint">Tutaj możesz osadzić swój widget.</p>
-                <p class="hint">Na przykład przez <code>&lt;script&gt;</code> albo <code>&lt;iframe&gt;</code>.</p>
+                <p class="hint">Widget NeoSchool ładuje się poniżej.</p>
+                <p class="hint">Jeśli nie widzisz treści, sprawdź połączenie z API lub konsolę przeglądarki.</p>
               </div>
             </div>
           </section>
@@ -151,5 +152,6 @@
         </div>
       </section>
     </main>
+    <script src="https://app.ogarneo.pl/static/widget/neoschool-widget.js" defer></script>
   </body>
 </html>
